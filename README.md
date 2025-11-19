@@ -9,3 +9,4 @@
 - [ ] Implement single/multiple mode \* (Let's solve this)
 - [ ] Add styling and animations
 - [ ] Add accessibility features
+- [ ] Change the icon
