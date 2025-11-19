@@ -1,20 +1,10 @@
-# Setup the following:
+# Accordion component
 
-- [x] Prettier
-- [x] Eslint
-  - [x] globals
-  - [x] eslint-config-prettier
-  - [x] eslint-plugin-react
-- [x] script tags for above
-- [x] tailwindcss
-- [x] prettier-plugin-tailwindcss
-- [x] shadcn
-
-_tools to choose from later_
-
-- [ ] tanstack router
-- [ ] tanstack query
-- [ ] rtk
-- [ ] rtk toolkit
-      or
-- [ ] zustand
+### TODO
+- [ ] Create the Accordion component structure
+- [ ] Create the AccordionItem component
+- [ ] Add the AccordionTrigger component
+- [ ] Add the AccordionContent component
+- [ ] Implement single/multiple mode
+- [ ] Add styling and animations
+- [ ] Add accessibility features
