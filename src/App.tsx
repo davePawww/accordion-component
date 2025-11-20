@@ -7,6 +7,8 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { faqs } from "./lib/data";
+import HAccordion from "@/components/h-accordion";
+import HAccordionItem from "@/components/h-accordion-item";
 
 function App() {
   return (
@@ -34,6 +36,11 @@ function App() {
         </Accordion>
 
         {/* Handmade Accordion */}
+        <HAccordion>
+          {faqs.map((faq, index) => (
+            <HAccordionItem key={`handmade-faq-${index}`} faq={faq} />
+          ))}
+        </HAccordion>
       </Container>
     </>
   );
