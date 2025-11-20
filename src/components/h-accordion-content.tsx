@@ -9,7 +9,9 @@ export default function HAccordionContent({
 }: HAccordionContentProps) {
   return (
     <div
-      className={`pt-4 text-sm text-slate-400 ${isOpen ? "block" : "hidden"}`}
+      className={`overflow-hidden text-sm text-slate-400 transition-all duration-400 ease-out ${
+        isOpen ? "pt-4" : "h-0"
+      }`}
     >
       {content}
     </div>

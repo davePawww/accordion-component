@@ -17,11 +17,9 @@ export default function HAccordionTrigger({
       onClick={onClick}
     >
       <p className="text-extrabold text-sm hover:underline">{title}</p>
-      {isOpen ? (
-        <ChevronDownIcon className="text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 rotate-180 transition-transform duration-400" />
-      ) : (
-        <ChevronDownIcon className="text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" />
-      )}
+      <ChevronDownIcon
+        className={`text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-400 ${isOpen && "rotate-180"}`}
+      />
     </div>
   );
 }
