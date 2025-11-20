@@ -1,6 +1,6 @@
 export default function Header() {
   return (
-    <div className="flex flex-col items-center justify-center gap-4 text-center">
+    <div className="mb-8 flex flex-col items-center justify-center gap-4 text-center">
       <h1 className="text-background text-3xl font-semibold">
         Frequently Asked Questions
       </h1>
