@@ -15,7 +15,8 @@ function App() {
     <>
       <Container>
         <Header />
-        {/* ShadCNs accordion */}
+
+        <h1 className="mt-8 mb-2 text-xl font-bold text-white">ShadCN</h1>
         <Accordion type="multiple" className="space-y-4">
           {faqs.map((faq, index) => {
             return (
@@ -35,7 +36,9 @@ function App() {
           })}
         </Accordion>
 
-        {/* Handmade Accordion */}
+        <h1 className="mt-8 mb-2 text-xl font-bold text-white">
+          Multiple Mode
+        </h1>
         <HAccordion>
           {faqs.map((faq, index) => (
             <HAccordionItem key={`handmade-faq-${index}`} faq={faq} />

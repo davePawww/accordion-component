@@ -16,7 +16,11 @@ export default function HAccordionItem({ faq }: HAccordionItemProps) {
 
   return (
     <div className="rounded-lg border border-slate-800 bg-slate-900 px-6 py-4 transition-colors hover:border-slate-700">
-      <HAccordionTrigger title={faq.title} onClick={handleClick} />
+      <HAccordionTrigger
+        title={faq.title}
+        isOpen={isOpen}
+        onClick={handleClick}
+      />
       <HAccordionContent content={faq.content} isOpen={isOpen} />
     </div>
   );

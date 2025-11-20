@@ -8,7 +8,9 @@ export default function HAccordionContent({
   isOpen,
 }: HAccordionContentProps) {
   return (
-    <div className={`pt-4 text-slate-400 ${isOpen ? "block" : "hidden"}`}>
+    <div
+      className={`pt-4 text-sm text-slate-400 ${isOpen ? "block" : "hidden"}`}
+    >
       {content}
     </div>
   );
