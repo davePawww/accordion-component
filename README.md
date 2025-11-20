@@ -5,8 +5,8 @@
 - [x] Create the Accordion component structure
 - [x] Create the AccordionItem component
 - [x] Add the AccordionContent component
-- [ ] Add the AccordionTrigger component
-- [ ] Implement single/multiple mode \* (Let's solve this)
-- [ ] Add styling and animations
-- [ ] Add accessibility features
+- [x] Add the AccordionTrigger component
+- [x] Implement single/multiple mode \* (Let's solve this)
+- [x] Add styling and animations
+- [x] Add accessibility features
 - [ ] Change the icon
